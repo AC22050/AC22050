@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **Industrial automation technologies**
 
-- 💬 Ask me about **electronics,computer science and gardening**
+- 💬 Ask me about **electronics,computer science and atomic gardening**
 
 - 📫 How to reach me **panzerlied44k2@proton.me**
 
