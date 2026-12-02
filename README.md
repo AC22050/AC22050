@@ -6,6 +6,7 @@
 - 💬 Ask me about **electronics,computer science and atomic gardening**
 
 - 📫 How to reach me **panzerlied44k2@proton.me**
+- **Fun Fact:** My favorite song is ANRI - I Can't Stop the Loneliness ([Watch](https://www.youtube.com/watch?v=H9R1Hl6sJeE&list=RDH9R1Hl6sJeE&start_radio=1)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
